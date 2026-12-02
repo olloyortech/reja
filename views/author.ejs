@@ -1,1 +1,330 @@
-console.log("Welcome to Author Page");
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" 
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap-grid.css" 
+    integrity="sha512-O2WE9LqIA7hYNqNAFnmn3rGTJs6nFF9/Lf+0q2GVgoG33+4wIymnlK68HJh68pqiti6UZUk+Mf3lZgYKN00QgQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/main.css">
+    <title>Portfolio</title>
+</head>
+
+<body>
+   <div class="frame">
+    <div class="main_frame">
+        <div class="left_frame">
+            <div class="left_1">
+             <div class="left_1-1">
+                <img
+                src="images/profile.png"
+                width="156px"
+                height="142px"
+                alt=""
+                />
+             </div>
+             <div class="left_1-2"><%=user.name%></div>
+             <div class="left_1-3"><%=user.profession%></div> 
+
+             <div class="left-icons">
+                <a class="link_href" href="">
+                    <div class="icon">
+                        <img src="icon/Vector-1.svg" class="icon-1"/>
+                    </div>
+                </a>
+                 <a class="link_href" href="">
+                    <div class="icon">
+                        <img src="icon/Vector-2.svg" class="icon-1"/>
+                    </div>
+                </a>
+                 <a class="link_href" href="">
+                    <div class="icon">
+                        <img src="icon/Vector-3.svg" class="icon-1"/>
+                    </div>
+                </a>
+                 <a class="link_href" href="">
+                    <div class="icon">
+                        <img src="icon/Vector-4.svg" class="icon-1"/>
+                    </div>
+                </a>
+                 <a class="link_href" href="">
+                    <div class="icon">
+                        <img src="icon/Vector-5.svg" class="icon-1"/>
+                    </div>
+                </a>
+                 <a class="link_href" href="">
+                    <div class="icon">
+                        <img src="icon/Vector-6.svg" class="icon-1"/>
+                    </div>
+                </a>
+
+              </div>
+            </div>
+
+
+
+
+            <div class="marginer"></div>
+            <div class="left_2">
+                <div class="left_2">
+                <div class="left_2-row">
+                    <div class="left_2-key">Age:</div>
+                    <div class="left_2-val"><%=user.age%></div>
+                </div>
+                <div class="left_2-row">
+                    <div class="left_2-key">Residence:</div>
+                    <div class="left_2-val"><%=user.residence%></div>
+                </div>
+                <div class="left_2-row">
+                    <div class="left_2-key">Freelance:</div>
+                    <div class="left_2-val available">Available</div>
+                </div>
+                <div class="left_2-row">
+                    <div class="left_2-key">Address:</div>
+                    <div class="left_2-val"><%=user.address%></div>
+                </div>
+            </div>
+            </div>
+
+            <div class="marginer"></div>
+            <div class="left_3">
+                <div class="left_title">Languages</div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.languages[0]%></span>
+                        <span>100%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 100%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.languages[1]%></span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.languages[2]%></span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.languages[3]%></span>
+                        <span>40%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 40%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="marginer"></div>
+
+            <div class="left_4">
+                <div class="left_title">Skills</div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.skills[0]%></span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.skills[1]%></span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.skills[2]%></span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.skills[3]%></span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill_item">
+                    <div class="skill_info">
+                        <span><%=user.skills[4]%></span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress_bar">
+                        <div class="progress_fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="marginer"></div>
+
+            <div class="left_5">
+                <div class="left_title">Extra Skills</div>
+                <div class="extra_item">
+                    <div class="extra_icon"></div>
+                    <span><%=user.extra_skills[0]%></span>
+                </div>
+                <div class="extra_item">
+                    <div class="extra_icon"></div>
+                    <span><%=user.extra_skills[1]%></span>
+                </div>
+                <div class="extra_item">
+                    <div class="extra_icon"></div>
+                    <span><%=user.extra_skills[2]%></span>
+                </div>
+                <div class="extra_item">
+                    <div class="extra_icon"></div>
+                    <span><%=user.extra_skills[3]%></span>
+                </div>
+            </div>
+            <div class="marginer"></div>
+        </div>
+
+        <div class="midd_frame">
+            <!-- Top Hero Banner -->
+            <div class="midd_1">
+                <div class="midd_1-left">
+                    <div class="midd_1-title">
+                        <%=user.profession%>
+                    </div>
+                    <div class="midd_1-desc">
+                        <%=user.about_me%>
+                    </div>
+                    <a class="hire_btn" href="#contact">
+                        HIRE ME
+                        <span class="hire_arrow">→</span>
+                    </a>
+                </div>
+                <div class="midd_1-right">
+                    <img src="images/profile2.png" alt="" />
+                </div>
+
+                <!-- Floating Geometric Shapes -->
+                <span class="shape shape-1"></span>
+                <span class="shape shape-2"></span>
+                <span class="shape shape-3"></span>
+                <span class="shape shape-4"></span>
+                <span class="shape shape-5"></span>
+                <span class="shape shape-6"></span>
+                <span class="shape shape-7"></span>
+            </div>
+
+            <!-- Bottom My Services Section -->
+            <div class="midd_2">
+                <div class="midd_2-header">
+                    <div class="midd_2-title">My Services</div>
+                    <div class="midd_2-desc"><%=user.service_desc%></div>
+                </div>
+
+                <div class="services_grid">
+                    <!-- Card 1: Web Development -->
+                    <div class="service_card">
+                        <img class="service_icon" src="icon/coding.svg" alt="" />
+                        <div class="service_name">Web Development</div>
+                        <div class="service_sub">Blog, E-Commerce</div>
+                    </div>
+
+                    <!-- Card 2: UI/UX Design -->
+                    <div class="service_card">
+                        <img class="service_icon" src="icon/illustration.svg" alt="" />
+                        <div class="service_name">UI/UX Design</div>
+                        <div class="service_sub">Mobile App, Website Design</div>
+                    </div>
+
+                    <!-- Card 3: Sound Design -->
+                    <div class="service_card">
+                        <img class="service_icon" src="icon/microphone.svg" alt="" />
+                        <div class="service_name">Sound Design</div>
+                        <div class="service_sub">Voice Over, Beat Making</div>
+                    </div>
+
+                    <!-- Card 4: Game Design -->
+                    <div class="service_card">
+                        <img class="service_icon" src="icon/game-development.svg" alt="" />
+                        <div class="service_name">Game Design</div>
+                        <div class="service_sub">Character Design, Props &amp; Objects</div>
+                    </div>
+
+                    <!-- Card 5: Photography -->
+                    <div class="service_card">
+                        <img class="service_icon" src="icon/photographer.svg" alt="" />
+                        <div class="service_name">Photography</div>
+                        <div class="service_sub">Portrait, Product Photography</div>
+                    </div>
+
+                    <!-- Card 6: Advertising -->
+                    <div class="service_card">
+                        <div class="service_name">Advertising</div>
+                        <div class="service_adv_desc">
+                        Need a custom web app, REST API, or AI-powered automation tool? Let's build a tailored solution designed specifically for your workflow.                       
+                     </div>
+                        <a class="order_now" href="#order">ORDER NOW &gt;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="right_frame">
+            <!-- Top Contrast / Theme Icon -->
+            <div class="right_contrast">
+                <img src="icon/contrast.svg" alt="Contrast" />
+            </div>
+
+            <div class="menu_item active">
+              <div class="tooltip">Home</div>
+            <!-- your existing Home icon code -->
+            </div>
+
+            <!-- Vertical Navigation Icons -->
+            <div class="right_nav">
+                <a class="nav_item active" href="#home" title="Home">
+                    <img src="icon/Home.svg" alt="Home" />
+                </a>
+                <a class="nav_item" href="#services" title="Services">
+                    <img src="icon/service.svg" alt="Services" />
+                </a>
+                <a class="nav_item" href="#education" title="Education">
+                    <img src="icon/cv.svg" alt="Education" />
+                </a>
+                <a class="nav_item" href="#portfolio" title="Portfolio">
+                    <img src="icon/Portfolio.svg" alt="Portfolio" />
+                </a>
+                <a class="nav_item" href="#blog" title="Blog">
+                    <img src="icon/blog.svg" alt="Blog" />
+                </a>
+                <a class="nav_item" href="#contact" title="Contact">
+                    <img src="icon/contact.svg" alt="Contact" />
+                </a>
+            </div>
+ 
+        </div>
+    </div>
+   </div> 
+</body>
+
+</html>
