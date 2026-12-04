@@ -1,5 +1,11 @@
 //MIT TASK A
 
+
+// Shunday 2 parametrli function tuzing, hamda birinchi parametrdagi letterni ikkinchi parametrdagi sozdan qatnashga sonini return qilishi kerak boladi.
+// MASALAN countLetter("e", "engineer") 3ni return qiladi.
+
+//  masalani yechimi:
+/*
 function countLetter(letter, word) {
     let count = 0;
     for (let i = 0; i < word.length; i++) {
@@ -15,8 +21,7 @@ let result2 = countLetter('r', 'raracosta');
 console.log(result2);  
 
 console.log(countLetter("e", "engineer"));
-
-
+*/
 
 
 
