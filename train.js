@@ -3,6 +3,7 @@
 MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
     yechimi:
 */
+//1-usul:
 function countDigits(str) {
     let count = 0;
 
@@ -14,10 +15,13 @@ function countDigits(str) {
 
     return count;
 }
+let result = countDigits("Olma8282828909");
 
+console.log(result);
 console.log(countDigits("ad2a54y79wet0sfgb9"));
 
 
+// 2-usul:
 function countDigits(str) {
     let count = 0;
 
