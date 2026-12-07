@@ -1,6 +1,45 @@
+/* MIT TASK B
+   sharti:Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+    yechimi:
+*/
+function countDigits(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if ("0123456789".includes(str[i])) {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countDigits("ad2a54y79wet0sfgb9"));
+
+
+function countDigits(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if (str[i] >= "0" && str[i] <= "9") {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countDigits("hello3222"));
+
+
+
+
+
+
 //MIT TASK A
 
-
+// sharti:
 // Shunday 2 parametrli function tuzing, hamda birinchi parametrdagi letterni ikkinchi parametrdagi sozdan qatnashga sonini return qilishi kerak boladi.
 // MASALAN countLetter("e", "engineer") 3ni return qiladi.
 
@@ -25,7 +64,7 @@ console.log(countLetter("e", "engineer"));
 
 
 
-console.log("Jack Ma maslahatlari");
+//console.log("Jack Ma maslahatlari");
 
 const list = [
     "yaxshi talaba boling", // 0-20
@@ -68,6 +107,7 @@ console.log("passed here 1"); */
 
 
 //Async function
+/*
 async function maslahatBering(a) {
     if (typeof a !== "number") throw new Error("insert a number");
     else if (a <= 20) return list[0];
@@ -112,3 +152,39 @@ async function run() {
 run();
 
 
+function natijaniChiqar(data) {
+    console.log(data);
+}
+function hisobla(a, callback) {
+    callback(a + 10);
+}
+hisobla(11, natijaniChiqar);
+
+console.log("I am learning");
+setTimeout(() => {
+    console.log("Javascript")
+},3000);
+console.log("I am learning");
+
+
+console.log("========");
+
+function countDigits(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+    if("0123456789" .includes(str[i])) {
+    count++;
+}
+    }
+    return count;
+  
+}
+let result = countDigits('hello3222');
+setTimeout(() => {
+    console.log(result);
+
+}, 3000);
+
+
+console.log('========='); */
