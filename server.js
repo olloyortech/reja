@@ -3,7 +3,7 @@ const mongodb = require("mongodb");
 
 let db;
  const connectionString =
-"mongodb+srv://odilovolloyor2_db_user:Olma2006@cluster0.1zvof1r.mongodb.net/reja?retryWrites=true&w=majority";
+"mongodb+srv://odilovolloyor2_db_user:Olma2006@cluster0.1zvof1r.mongodb.net/Reja?retryWrites=true&w=majority";
 mongodb.connect(connectionString, {
    useNewUrlParser: true,
    useUnifiedTopology: true, 
