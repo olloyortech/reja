@@ -14,6 +14,7 @@ fs.readFile("database/user.json", "utf8", (err, data) =>{
 
 //MongoDB connect
 const db = require("./server").db();
+const mongodb = require("mongodb");
 
 // 1: Kirish code
 app.use(express.static('public')); //public folder userga ochiq,keyincalik css designlar qoshiladi
@@ -45,12 +46,17 @@ app.post("/create-item", (req, res) => {
     db.collection("plans").insertOne(
         { reja: new_reja },
         (err, data) => {
-            if (err) {
-                console.log("INSERT ERROR:", err);
-                return res.send("Something went wrong");
-            }
+            console.log(data.ops);
+            res.json(data.ops[0]);
+});
+});
 
-            res.send("Successfully added");
+app.post("/delete-item", (req, res) => {
+    const id = req.body.id;
+    db.collection("plans").deleteOne(
+        {_id: new mongodb.ObjectId(id) },
+        function (err, data) {
+            res.json({ state: "success" });
         }
     );
 });

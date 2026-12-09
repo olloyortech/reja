@@ -1,10 +1,81 @@
+
+/*MITASK-C 
+
+Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, 
+hamda classning 3ta methodi bolsin, biri qoldiq, 
+biri sotish va biri qabul. Har bir method ishga tushgan vaqt ham log qilinsin.
+MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta non,
+ 5ta lagmon va 2ta cola mavjud! shop.sotish('non', 3) & shop.qabul('cola', 4) & shop.qoldiq() return hozir 20:50da 1ta non,
+  5ta lagmon va 6ta cola mavjud!
+
+  yechimi:
+*/
+class Shop {
+    constructor(non, lagmon, cola) {
+        this.non = non;
+        this.lagmon = lagmon;
+        this.cola = cola;
+    }
+
+    qoldiq() {
+        let vaqt = new Date().toLocaleTimeString();
+
+        console.log(`Hozir ${vaqt} da ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud!`);
+    }
+
+    sotish(mahsulot, son) {
+        if (mahsulot === "non") {
+            this.non -= son;
+        } else if (mahsulot === "lagmon") {
+            this.lagmon -= son;
+        } else if (mahsulot === "cola") {
+            this.cola -= son;
+        }
+
+        console.log("Sotish vaqti:", new Date().toLocaleTimeString());
+    }
+
+    qabul(mahsulot, son) {
+        if (mahsulot === "non") {
+            this.non += son;
+        } else if (mahsulot === "lagmon") {
+            this.lagmon += son;
+        } else if (mahsulot === "cola") {
+            this.cola += son;
+        }
+
+        console.log("Qabul qilish vaqti:", new Date().toLocaleTimeString());
+    }
+}
+
+const shop = new Shop(4, 5, 2);
+
+shop.qoldiq();
+
+shop.sotish("non", 3);
+
+shop.qabul("cola", 4);
+
+shop.qoldiq();
+
+
+
+
+
+
+
+
+
+
+
+
 /* MIT TASK B
    sharti:Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
 MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
     yechimi:
 */
 //1-usul:
-function countDigits(str) {
+/* function countDigits(str) {
     let count = 0;
 
     for (let i = 0; i < str.length; i++) {
@@ -36,7 +107,7 @@ function countDigits(str) {
 
 console.log(countDigits("hello3222"));
 
-
+*/
 
 
 
