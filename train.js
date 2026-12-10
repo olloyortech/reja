@@ -1,3 +1,30 @@
+/*MIT TASK D : 
+
+Shunday function tuzing, u 2ta string parametr ega bolsin, 
+hamda agar har ikkala string bir hil 
+harflardan iborat bolsa true aks holda false qaytarsin
+
+MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
+*/
+ // yechimi:
+ function checkContent(str1, str2) {
+    if (str1.length !== str2.length) {
+        return false;
+    }
+    let first = str1.split("").sort().join("");
+    let second=  str2.split("").sort().join("");
+    console.log(first, second);
+
+    if (first === second) {
+        return true;
+    }else {
+        return false;
+    }
+} 
+    console.log(checkContent("Olloyor", "royollO"));
+
+
+
 
 /*MITASK-C 
 
@@ -9,7 +36,7 @@ MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta 
   5ta lagmon va 6ta cola mavjud!
 
   yechimi:
-*/
+
 class Shop {
     constructor(non, lagmon, cola) {
         this.non = non;
@@ -57,7 +84,7 @@ shop.sotish("non", 3);
 shop.qabul("cola", 4);
 
 shop.qoldiq();
-
+*/
 
 
 
